@@ -800,12 +800,12 @@
     "relative_path_to_charmcraft_yaml": "."
   },
   {
-    "github_repository": "canonical/postgresql-single-kernel-library",
+    "github_repository": "canonical/postgresql-operators",
     "ref": "16/edge",
     "relative_path_to_charmcraft_yaml": "tests/charms/postgresql_k8s_test_charm"
   },
   {
-    "github_repository": "canonical/postgresql-single-kernel-library",
+    "github_repository": "canonical/postgresql-operators",
     "ref": "16/edge",
     "relative_path_to_charmcraft_yaml": "tests/charms/postgresql_vm_test_charm"
   }
